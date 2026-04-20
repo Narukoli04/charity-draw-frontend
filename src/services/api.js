@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "http://localhost:8080/api"
+  baseURL: "https://charity-draw-backend-production.up.railway.app/api"
 });
 
 // ===== TOKEN ADD =====
